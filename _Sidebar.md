@@ -1,7 +1,5 @@
-[Home](https://github.com/osirisOfGit/BG3_Absolutes_Laboratory/wiki)
+[Home](https://github.com/osirisOfGit/BG3_Absolutes_Laboratory/wiki) | [Nexus](https://www.nexusmods.com/baldursgate3/mods/16217)
 
-[Nexus](https://www.nexusmods.com/baldursgate3/mods/16217)
+### Mutators
 
-
-
-
+[Spell Lists](./Mutators/SpellLists.md)
