@@ -16,6 +16,8 @@ next anchor level in the group, whichever comes first.
 For example, in the above screenshot there are two level pools - the way this is configured, any entity that is level 1-4 will be eligible for the first pool, 
 and any that are level 5 or above are eligible for the second pool.
 
+### Spell Lists
+
 This approach allows you to simulate (optional) multiclassing - in the same example, you can see we defined both of our Death and Life Cleric spell lists - this does NOT mean
 the entity will receive both - rather, they will randomly recieve one of them.
 
@@ -29,5 +31,14 @@ If they're assigned Death Cleric again, they'll receive level 5 spells, and cont
 If they're assigned Assassain, they'll only receive Assassain's level 1 spells at level 5, level 2 spells at level 6, and so on.
 
 This means you could also set up a pool that dips into a multiclass and comes back out to continue the main progression by setting a third spell pool at level 7 for Death/Life cleric again - at that point, they'll continue with the last level they were at for that list, which in this case was level 5.
+
+### Loose Spells
+
+You can also see above that we have loose Spells defined outside of a spell list - these spells do _not_ have randomized pools - instead, they're only Guaranteed, Cast On Combat Start, and Cast on Level Load. They're intended for two main use-cases:
+
+1. You don't want to assign entire lists to an NPC, maybe a boss, but want to supplement them with specific ones 
+1. You want to assign an NPC a list, but want to ensure they have specific spells for their kit regardless of their list, i.e. giving an Underdark smuggler the Light spell
+
+Any number of spells can be added here, but keep in mind that the game's AI can't handle large amounts of spells well - they tend to crash when reaching the 7-8+ range, depending on the AI archetype. Spells that are set as Cast on Combat Start/Level Load aren't added to the spellbook though, so you can safely add as many as you'd like
 
 ## Group Settings
