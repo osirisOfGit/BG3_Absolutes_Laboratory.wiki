@@ -8,6 +8,6 @@ This mutator is intended to enable heavily guided randomness in NPC's spell list
 
 In the mutator itself, you can design multiple Spell List _Pools_, which are pools of Leveled Groups.
 
-![Image of Spell Pools and Leveled Groups in the Mutator](./image.png)
+![Image of Spell Pools and Leveled Groups in the Mutator](/Mutators/spellList/image.png)
 
 In each pool
