@@ -2,4 +2,4 @@
 
 ### Mutators
 
-[Spell Lists](./Mutators/SpellLists.md)
+- [Spell Lists](./Mutators/spellList/SpellLists.md)
