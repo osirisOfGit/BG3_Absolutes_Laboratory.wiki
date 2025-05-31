@@ -42,3 +42,23 @@ You can also see above that we have loose Spells defined outside of a spell list
 Any number of spells can be added here, but keep in mind that the game's AI can't handle large amounts of spells well - they tend to crash when reaching the 7-8+ range, depending on the AI archetype. Spells that are set as Cast on Combat Start/Level Load aren't added to the spellbook though, so you can safely add as many as you'd like
 
 ## Group Settings
+
+### Amount Of Random Spells To Give Per Level
+
+As mentioned in [Spell List Designer](#spell-list-designer), all Spell Lists have a randomized pool of spells each level - this not only allows a great degree of variety in NPCs when
+using wide-reaching selectors, but is also a major stability and performance feature.
+
+BG3's AI doesn't handle having lots of choices well - there are some exceptions to this, but a guiding principle in your mutators should be to limit the amount of thinking the AI has to do to increase stability and performance (will require lots of experimenting, not all NPCs are built equal in this regard). Aiming for 6-7 total spells (not counting common actions) is generally a good target.
+
+![Screenshot of the Amount of Random Spels To Give Per Level Setting in IMGUI](./resources/Mutators/SpellLists/Randomized%20Spell%20Pool%20Size.png)
+
+This setting will allow you to control how many of those random spells to give an NPC per level. Levels specified do not need to be consecutive - as shown above (which are the default values), you can specify only the levels that you want the number to change. 
+
+The default values set it up so that NPCs receive 2 spells at level 1 and 2 more at level 2 (4 total spells), 0 spells 3-4, 1 spell 5 + 6, so on, so forth. 
+This allows you to tune your distribution to your spell list(s), focusing on the important spells depending on the target's level
+
+### Criteria
+
+
+
+### Spell Sources + Spells to Remove
