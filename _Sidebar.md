@@ -2,4 +2,4 @@
 
 ### Mutators
 
-- [Spell Lists](https://github.com/osirisOfGit/BG3_Absolutes_Laboratory/wiki/SpellLists)
+- [Spell Lists](https://github.com/osirisOfGit/BG3_Absolutes_Laboratory/wiki/Mutator-SpellLists)
