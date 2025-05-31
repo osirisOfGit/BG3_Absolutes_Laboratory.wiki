@@ -10,6 +10,8 @@ In the mutator itself, you can design multiple Spell List Groups, which are grou
 
 <img src="./resources/Mutators/SpellLists/SpellGroupsAndPools.png" alt="Spell Groups and Leveled Pools overview" width="50%" />
 
+If you specify multiple Spell List Groups that an entity is eligible for (see [criteria](#criteria) below), one will be randomly chosen.
+
 In each pool you'll define an Anchor level, which is the minimum level an entity must be to be eligible for that pool - that pool will apply to that entity up to level 30 or until the
 next anchor level in the group, whichever comes first. 
 
@@ -59,6 +61,12 @@ This allows you to tune your distribution to your spell list(s), focusing on the
 
 ### Criteria
 
+Criteria are used to create generic mutations with guided Spell Group assignements - for example, say you wanted to assign all Goblin Booyaghs as either Shadow Sorcerors or Death Clerics, all Goblin Warriors as Fighters, and all Goblin Archers as Gloomstalkers. You could create 3 distinct mutations, but that increases mutation bloat for not great reasons - all those entities are goblins, so we should be able to process them together and keep our mutation set up relatively clean.
 
+![Image of Criteria Section in IMGUI](./resources/Mutators/SpellLists/Criteria.png)
+
+These criteria allow exactly that - by combining with a Race selector, you can set up 3 different Groups to accomplish that distribution by specifying the relevant criteria. These are best combined with Ability and Class mutators, but even by default should serve many usecases.
 
 ### Spell Sources + Spells to Remove
+
+
