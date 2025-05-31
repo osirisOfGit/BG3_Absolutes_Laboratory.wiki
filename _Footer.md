@@ -1,0 +1,1 @@
+[Nexus Mods Page](https://www.nexusmods.com/baldursgate3/mods/16217) | [Norbyte's ScriptExtender](https://github.com/Norbyte/bg3se) | [ShinyHobo's Modders Multitool](https://github.com/ShinyHobo/BG3-Modders-Multitool)
