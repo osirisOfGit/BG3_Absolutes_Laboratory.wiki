@@ -9,5 +9,5 @@ This tool differs from [Scribe](https://www.nexusmods.com/baldursgate3/mods/9200
 
 Demo Video:
 
-<video src='./resources/Inspector/Inspector_Demo.mp4'>
+https://github.com/user-attachments/assets/0c415e5e-6d47-44b9-b6e1-940ba034a441
 
