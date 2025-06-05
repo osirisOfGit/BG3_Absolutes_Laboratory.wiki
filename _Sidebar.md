@@ -5,7 +5,7 @@
 
 ## Mutations
 
-[Landing + Overview](https://github.com/osirisOfGit/BG3_Absolutes_Laboratory/wiki/Mutations)
+[Overview](https://github.com/osirisOfGit/BG3_Absolutes_Laboratory/wiki/Mutations)
 
 ### Selectors
 

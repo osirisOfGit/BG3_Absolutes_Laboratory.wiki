@@ -87,4 +87,12 @@ https://github.com/user-attachments/assets/3eb915d6-b19a-4897-94f9-cb6246ef3ec2
 
 </details>
 
-## Mutations
+## Mutators
+
+These are what actually change, or mutate, NPCs. Mutators adhere to the following philosophies:
+
+1. All entities can be mutated in a safe manner - users should not have to account for any individual entity's weirdness to avoid breaking other entities
+1. All mutations should be completely reversable without the user having to reload to save before the mutations were applied
+1. All mutation results should be visible and understandable in the Inspector
+
+Given the complex and distinct nature of each Mutation, there isn't much else that can be summarized about them. See [Profiles](https://github.com/osirisOfGit/BG3_Absolutes_Laboratory/wiki/Profiles) for more info about the nuances of loading Mutations

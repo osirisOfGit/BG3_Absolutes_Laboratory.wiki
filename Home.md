@@ -24,3 +24,9 @@ specific Mutation configurations, I will not help understand what other people's
 
 You can view the current backlog here: https://github.com/users/osirisOfGit/projects/3/views/1
 No particular order is guaranteed, feel free to suggest prioritizations 
+
+
+## General Tips
+
+- Anything in the in-game UI with `( ? )` has a tooltip if you hover it 
+
