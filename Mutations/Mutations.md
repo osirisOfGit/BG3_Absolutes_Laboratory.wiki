@@ -19,7 +19,7 @@ The Dry Run button will preview the results of your selectors based on what was 
 
 Let's start with the below:
 
-![Myconid Selector - Half](../resources/Selectors/Myconid%20Selector%20-%20Half.png)
+![Myconid Selector - Half](./resources/Selectors/Myconid%20Selector%20-%20Half.png)
 
 This shows using a Nested query - in DB Query Terms, this might look like:
 ```
@@ -45,7 +45,7 @@ WHERE
 
 That checkbox you see next to the Faction is available for any resources that have children inheriting from them. Shift-click on the checkbox to see the hierarchy:
 
-![Children of Myconid Faction](../resources/Selectors/Myconid%20Children.png)
+![Children of Myconid Faction](./resources/Selectors/Myconid%20Children.png)
 
 For this faction, you can see BroodingMyconid is the only child, so if the checkbox was checked that faction would also be included in the query, turning it into
 
@@ -59,7 +59,7 @@ WHERE
 
 Finally, we can add another selector at the same level as the first:
 
-![Myconid Full Selector](../resources/Selectors/Myconid%20Selector%20-%20Full.png)
+![Myconid Full Selector](./resources/Selectors/Myconid%20Selector%20-%20Full.png)
 
 This adds an `AND` clause, specifying that entities much match the above criteria AND also have `Myconid_Adult_WhiteSpores` as a CharacterStat, turning the query into
 
