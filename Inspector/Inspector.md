@@ -1,0 +1,12 @@
+# The Inspector
+
+This tool allows you to, well, inspect entities on the server - initiate a scan first so Lab knows what entities exist.
+
+This tool differs from [Scribe](https://www.nexusmods.com/baldursgate3/mods/9200) in the following ways:
+- Scribe is an accurate representation of SE's interpretation of the game - Lab takes a more tailored approach, focusing on components and data that are specifically useful for Lab
+- Lab only processes Character Entities (and item entities if associated to those characters)
+- Lab enables teleporting between levels and to specific entities (or bringing entities to you!)
+
+Demo Video:
+
+![Video Demo Of The Inspector](./resources/Inspector/Inspector_Demo.mp4)
