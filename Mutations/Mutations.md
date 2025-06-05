@@ -80,10 +80,9 @@ If a And/Or is not chosen between two selectors, `AND` is the assumed operation.
 
 </details>
 
-
 <details>
 <summary>Demo</summary>
-
+https://github.com/user-attachments/assets/3eb915d6-b19a-4897-94f9-cb6246ef3ec2
 </details>
 
 ## Mutations
