@@ -8,7 +8,7 @@ This mutator is intended to enable heavily guided randomness in NPC's spell list
 
 In the mutator itself, you can design multiple Spell List Groups, which are groups of Leveled Pools.
 
-<img src="./resources/Mutators/SpellLists/SpellGroupsAndPools.png" alt="Spell Groups and Leveled Pools overview" width="50%" />
+<img src="../resources/Mutators/SpellLists/SpellGroupsAndPools.png" alt="Spell Groups and Leveled Pools overview" width="50%" />
 
 If you specify multiple Spell List Groups that an entity is eligible for (see [criteria](#criteria) below), one will be randomly chosen.
 
@@ -52,7 +52,7 @@ using wide-reaching selectors, but is also a major stability and performance fea
 
 BG3's AI doesn't handle having lots of choices well - there are some exceptions to this, but a guiding principle in your mutators should be to limit the amount of thinking the AI has to do to increase stability and performance (will require lots of experimenting, not all NPCs are built equal in this regard). Aiming for 6-7 total spells (not counting common actions) is generally a good target.
 
-![Screenshot of the Amount of Random Spels To Give Per Level Setting in IMGUI](./resources/Mutators/SpellLists/Randomized%20Spell%20Pool%20Size.png)
+![Screenshot of the Amount of Random Spels To Give Per Level Setting in IMGUI](../resources/Mutators/SpellLists/Randomized%20Spell%20Pool%20Size.png)
 
 This setting will allow you to control how many of those random spells to give an NPC per level. Levels specified do not need to be consecutive - as shown above (which are the default values), you can specify only the levels that you want the number to change. 
 
@@ -63,7 +63,7 @@ This allows you to tune your distribution to your spell list(s), focusing on the
 
 Criteria are used to create generic mutations with guided Spell Group assignements - for example, say you wanted to assign all Goblin Booyaghs as either Shadow Sorcerors or Death Clerics, all Goblin Warriors as Fighters, and all Goblin Archers as Gloomstalkers. You could create 3 distinct mutations, but that increases mutation bloat for not great reasons - all those entities are goblins, so we should be able to process them together and keep our mutation set up relatively clean.
 
-![Image of Criteria Section in IMGUI](./resources/Mutators/SpellLists/Criteria.png)
+![Image of Criteria Section in IMGUI](../resources/Mutators/SpellLists/Criteria.png)
 
 These criteria allow exactly that - by combining with a Race selector, you can set up 3 different Groups to accomplish that distribution by specifying the relevant criteria. These are best combined with Ability and Class mutators, but even by default should serve many usecases.
 
