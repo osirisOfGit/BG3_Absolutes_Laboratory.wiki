@@ -6,6 +6,7 @@
 ## Mutations
 
 [Overview](https://github.com/osirisOfGit/BG3_Absolutes_Laboratory/wiki/Mutations)
+
 [Profiles](https://github.com/osirisOfGit/BG3_Absolutes_Laboratory/wiki/Profiles)
 
 ### Selectors
