@@ -18,7 +18,7 @@ specific Mutation configurations, I will not help understand what other people's
 
 ### What I Can And Will Help With:
 1. Adding new features and QOL, provided they fit with the intention and theme of Lab and wouldn't be better implemented via existing modding practices (will be discussed as necessary)
-1. Fixing issues from improper implementation on my side, provided you recreate the scenario with a bare-minimum Mutation and can speak to why it's behaving in an incorrect way
+1. Fixing issues from improper implementation on my side, provided you recreate the scenario with a bare-minimum Mutation, and can implement the feature successfully using SE and/or can speak to why it's behaving in an incorrect way
 1. Providing clarification on how Lab's functionality is supposed to work, though any questions that are already answered in this wiki will be ignored for the sake of my own time and sanity. If you have constructive feedback on this wiki's usability, I'll gladly accept and consider it.
 
 
