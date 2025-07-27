@@ -10,7 +10,7 @@ Mutations are applied in the order specified - later Mutations override earlier 
 1. The profiles are too complex for any reliable change detection, especially given the random nature of some of the mutators
 1. Mods added between save loads can affect the outcome of a Mutator (i.e. a mod adding spells to a progression linked to a Spell List mutator), which would be impossible for Lab to track and predict
 
-Users should only really notice this if they save in the middle of combat, then reload, and even then most mutators shouldn't cause any really noticeable differences. This is an untested theory though, so please provide feedback!
+Users should only really notice this if they save in the middle of combat, then reload, and even then most mutators shouldn't cause any differences an average user would notice. This is an untested theory though, so please provide feedback!
 
 Create your profile by dragging and dropping mutations from the left sidebar into the profile section, onto the buttons - you can do it for blank or populated buttons.
 
