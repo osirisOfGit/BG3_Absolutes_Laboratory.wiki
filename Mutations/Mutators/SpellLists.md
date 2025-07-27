@@ -1,6 +1,6 @@
 # Spell List Mutators
 
-#### Dependencies: Level || Transient: No
+#### Dependency On: [Level](https://github.com/osirisOfGit/BG3_Absolutes_Laboratory/wiki/Level) || Transient: No
 
 This mutator is intended to enable heavily guided randomness in NPC's spell lists that can both mimic existing progression-based lists and include your own customizations
 
