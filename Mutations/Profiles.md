@@ -18,7 +18,7 @@ Lab will also record any mods used for resources/stats in the packaged mutations
 
 If any mutations from Mods are used (see below), those mutations will not be exported - instead, a dependency on the mod providing those mutations will be recorded, preserving the link to that mod. If you want to package the mutation separately, copy it to your own folder first, use that in your profile, then export.
 
-![Profile Dependency Warning](../resources/Profiles/Dependency%20Validation.png)
+![Profile Dependency Warning](./resources/Profiles/Dependency%20Validation.png)
 
 ### For Packaging With A Mod
 
@@ -58,4 +58,4 @@ The contents of the second file, `ExportedModMetaLsxDependencies.lsx`, should be
         </node>
 ```
 
-![Meta.lsx Dependency](../resources/Profiles/Meta%20Dependency%20Validation.png)
+![Meta.lsx Dependency](./resources/Profiles/Meta%20Dependency%20Validation.png)
