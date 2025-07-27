@@ -19,3 +19,4 @@
 - [Spell Lists](https://github.com/osirisOfGit/BG3_Absolutes_Laboratory/wiki/SpellLists)
 - [Abilities](https://github.com/osirisOfGit/BG3_Absolutes_Laboratory/wiki/Abilities)
 - [Progressions](https://github.com/osirisOfGit/BG3_Absolutes_Laboratory/wiki/Progressions)
+- [(Sub)Classes](https://github.com/osirisOfGit/BG3_Absolutes_Laboratory/wiki/Classes-And-Subclasses)
