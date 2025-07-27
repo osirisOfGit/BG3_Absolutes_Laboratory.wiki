@@ -14,7 +14,11 @@ The Ability Overrides section is separate from the Abilities Mutator - this dict
 
 ![Abilities Stats](./resources/Mutators/Classes-And-Subclasses/Abilities%20Stats.png)
 
-### Sample Logs
+### Demo
+
+https://github.com/user-attachments/assets/9242d13d-c209-41fc-bfee-da73817225e5
+
+#### Sample Logs
 ```
 [DEBUG] (S) ==== Starting mutator Classes And Subclasses (priority 7) ====
 [DEBUG] (S) 1 potential class groups were identified - randomly choosing one
