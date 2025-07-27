@@ -14,4 +14,4 @@ If you want your chosen profile to automatically activate when you start a new g
 
 Profiles added via mods will be automatically available as long as they're loaded correctly (like any other mod) - you don't have to do anything special.
 
-
+https://github.com/user-attachments/assets/b55efdfb-1fe2-474b-8080-bd3d47fc1d6b
