@@ -10,7 +10,7 @@ If you want your chosen profile to automatically activate when you start a new g
 
 You can set this same dropdown to "Disabled" in a game where you don't want Lab to run and save, so the default won't be used in any save afterwards for that campaign, but will still be the default for others.
 
-Profiles added via mods will be automatically available as long as they're loaded correctly (like any other mod) - you don't have to do anything special.
+Profiles added via mods will be automatically available as long as they're loaded correctly (like any other mod) - you don't have to do anything special. Profiles imported this way are marked with `(M)`
 
 https://github.com/user-attachments/assets/b55efdfb-1fe2-474b-8080-bd3d47fc1d6b
 

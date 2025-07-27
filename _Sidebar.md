@@ -9,8 +9,9 @@
 
 ### [User Loading A Profile Guide](https://github.com/osirisOfGit/BG3_Absolutes_Laboratory/wiki/User-Profiles-Guide)
 
-### [Selectors](https://github.com/osirisOfGit/BG3_Absolutes_Laboratory/wiki/Selectors)
+### [Profiles (For Technical Users)](https://github.com/osirisOfGit/BG3_Absolutes_Laboratory/wiki/Profiles)
 
+### [Selectors](https://github.com/osirisOfGit/BG3_Absolutes_Laboratory/wiki/Selectors)
 
 ### Mutators
 
