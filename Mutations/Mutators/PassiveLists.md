@@ -20,7 +20,7 @@ This interface is built via the same factory as [Spell Lists](https://github.com
 ![Passive List Mutator](./resources/Mutators/PassiveLists/PassiveListMutator.png)
 
 This is designed very similarily to [Spell Lists](https://github.com/osirisOfGit/BG3_Absolutes_Laboratory/wiki/SpellLists) again, so only the differences are notated:
-- There are no level pools - instead, the mutator checks the combiend levels of the linked Spell Lists that were assigned and uses that to determine what level to use for the given list
+- There are no level pools - instead, the mutator checks the combined levels of the linked Spell Lists that were assigned and uses that to determine what level to use for the given list
 	- If there are no Linked Spell lists, the entity level will be used instead
 - There are no criteria due to the Spell List dependency
 
