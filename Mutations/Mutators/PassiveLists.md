@@ -24,6 +24,10 @@ This is designed very similarily to [Spell Lists](https://github.com/osirisOfGit
 	- If there are no Linked Spell lists, the entity level will be used instead
 - There are no criteria due to the Spell List dependency
 
+### Demo
+
+https://github.com/user-attachments/assets/c0aec0fb-0bcb-4428-b50e-33e7ce7b6a9a
+
 #### Sample Logs
 ```
 [DEBUG] (S) ==== Starting mutator PassiveList (priority 13) ====
