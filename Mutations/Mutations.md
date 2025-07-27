@@ -98,3 +98,7 @@ These are what actually change, or mutate, NPCs. Mutators adhere to the followin
 Some mutators are also designed to be dependent on other mutators - these dependencies are listed in their respectives pages, but users don't have to concern themselves with this much, as each mutator is assigned an internal priority that ensures correct application order. Just know that the UI will render the mutators in this assigned order (if multiple mutators share the same priority, order is not guaranteed between sessions), and this priority is documented in the DEBUG logs: `==== Starting mutator Classes And Subclasses (priority 8) ====`
 
 Given the complex and distinct nature of each Mutation, there isn't much else that can be summarized about them. See [Profiles](https://github.com/osirisOfGit/BG3_Absolutes_Laboratory/wiki/Profiles) for more info about the nuances of loading Mutations
+
+Quick Demo:
+
+https://github.com/user-attachments/assets/f5ddbee5-f14f-40d3-ac37-07103a51fa62
