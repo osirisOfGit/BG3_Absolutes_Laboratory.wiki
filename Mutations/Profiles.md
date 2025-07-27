@@ -25,3 +25,4 @@ If you were given a loose .json file containing the profile you want to use:
 6. Select it in the dropdown
 7. Done!
 
+https://github.com/user-attachments/assets/563a99dc-eb2c-4ed3-9422-2c1167b05ac8
