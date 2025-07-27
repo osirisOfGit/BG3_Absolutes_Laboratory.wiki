@@ -4,7 +4,7 @@
 
 ![(Sub)Classes overview](./resources/Mutators/Classes-And-Subclasses/(Sub)classes.png)
 
-Functionally speaking, Classes have very little impact on gameplay functionality - as far as I'm aware, it only matters for specific spells that check Class level instead of entity level. Still, it's good flavour, and useful in those cases, so here we are.
+Functionally speaking, Classes have very little impact on gameplay functionality - as far as I'm aware, it only matters for specific spells that check Class level instead of entity level. Still, it's good flavour, useful in those cases, and a valuable dependency for the Action Resources Mutator, so here we are.
 
 As shown above, you can assign multiple (sub)classes to an entity, divying up the character level for each Class, but the total value must equal 100%. 
 
@@ -19,6 +19,7 @@ The Ability Overrides section is separate from the Abilities Mutator - this dict
 https://github.com/user-attachments/assets/9242d13d-c209-41fc-bfee-da73817225e5
 
 #### Sample Logs
+
 ```
 [DEBUG] (S) ==== Starting mutator Classes And Subclasses (priority 7) ====
 [DEBUG] (S) 1 potential class groups were identified - randomly choosing one
