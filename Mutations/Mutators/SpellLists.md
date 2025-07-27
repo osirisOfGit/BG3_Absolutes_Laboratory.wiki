@@ -83,7 +83,7 @@ using wide-reaching selectors, but is also a major stability and performance fea
 
 BG3's AI doesn't handle having lots of choices well - there are some exceptions to this, but a guiding principle in your mutators should be to limit the amount of thinking the AI has to do to increase stability and performance (will require lots of experimenting, not all NPCs are built equal in this regard). Aiming for 6-7 total spells (not counting common actions) is generally a good target.
 
-![Screenshot of the Amount of Random Spels To Give Per Level Setting in IMGUI](./resources/Mutators/SpellLists/Randomized%20Spell%20Pool%20Size.png)
+![Screenshot of the Amount of Random Spells To Give Per Level Setting in IMGUI](./resources/Mutators/SpellLists/Randomized%20Spell%20Pool%20Size.png)
 
 This setting will allow you to control how many of those random spells to give an NPC per level. Levels specified do not need to be consecutive - as shown above (which are the default values), you can specify only the levels that you want the number to change. 
 
@@ -100,4 +100,40 @@ These criteria allow exactly that - by combining with a Race selector, you can s
 
 ### Spell Sources + Spells to Remove
 
+You can also choose what spells Lab will _attempt_ to remove - this is _not_ a guaranteed operation, as the game will often force spells from specific sources to be on the entity. The primary use-case so far is to remove spells assigned via the Template's Skill List, which are under SpellSet2 (which is also the sourceType Lab will assign its added spells)
 
+<details>
+<summary>Example</summary>
+
+For example, True Soul Gut has the following in her template:
+![Gut Template Skill List](./resources/Mutators/SpellLists/Gut%20Template%20SkillList.png)
+
+So this can be removed by selecting SpellSet2 from
+![Spell Source Popup](./resources/Mutators/SpellLists/Spell%20Sources%20To%20Remove.png)
+
+Which is accomplished by removing them from the Template associated to her entity handle
+</details>
+
+#### Sample Logs
+
+```
+[DEBUG] (S) ==== Starting mutator Character Level (priority 5) ====
+[DEBUG] (S) Base level above the player level is 3 (post XPReward calculation)
+[DEBUG] (S) Adding a random value between 0 and 2 to the base value 3
+[DEBUG] (S) Highest player level is 1
+[DEBUG] (S) Changed level from 4 to 4
+[DEBUG] (S) ==== Finished mutator Character Level in 2ms ====
+[DEBUG] (S) ==== Starting mutator SpellList (priority 6) ====
+[DEBUG] (S) Selected spellList Destructo (d4e2edc8-87c2-4ab2-beab-4e6e58bee1d6) for anchor level 1, using levels 1-2
+[DEBUG] (S) Giving 2 random spells out of 0 from level 1
+[DEBUG] (S) Giving 2 random spells out of 25 from level 2
+[DEBUG] (S) Added spell Zone_BurningHands
+[DEBUG] (S) Added spell Projectile_WitchBolt
+[DEBUG] (S) Selected spellList New Spell List (444cbbe8-0159-424a-9e09-eafe2f1c6395) for anchor level 3, using levels 1-1
+[DEBUG] (S) Used on level load spell Shout_ArmorOfAgathys
+[DEBUG] (S) Skipping level 3 for random spell assignment due to configured size being 0
+[DEBUG] (S) Selected spellList Destructo (d4e2edc8-87c2-4ab2-beab-4e6e58bee1d6) for anchor level 4, using levels 3-4
+[DEBUG] (S) Skipping level 3 for random spell assignment due to configured size being 0
+[DEBUG] (S) Skipping level 4 for random spell assignment due to configured size being 0
+[DEBUG] (S) ==== Finished mutator SpellList in 0ms ====
+```
