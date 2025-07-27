@@ -1,6 +1,6 @@
 # Level Mutator
 
-#### Dependencies: None || Transient: No
+#### Dependencies: None || Transient: No || Additive: No
 ---
 ![Level Overview](./resources/Mutators/Level/Level%20Overview.png)
 

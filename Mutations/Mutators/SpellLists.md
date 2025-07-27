@@ -1,6 +1,8 @@
 # Spell List Mutators
 
-#### Dependency On: [Level](https://github.com/osirisOfGit/BG3_Absolutes_Laboratory/wiki/Level) || Transient: No
+#### Dependency On: [Level](https://github.com/osirisOfGit/BG3_Absolutes_Laboratory/wiki/Level) || Transient: No || Additive Behavior - All groups will be combined into one large pool, which will be pulled from randomly post-filter
+
+---
 
 This mutator is intended to enable heavily guided randomness in NPC's spell lists that can both mimic existing progression-based lists and include your own customizations
 
