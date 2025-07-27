@@ -6,6 +6,11 @@ This mutator is intended to enable heavily guided randomness in NPC's spell list
 
 ## Spell List Designer
 
+Keybinds:
+- Shift-left click to open the Inspector Popout
+- Ctrl-left click to select multiple spell icons - can only select multiples of the same source (i.e. multiple linked spells, multiple manual spells, multiple spells in the sidebar). Ctrl-left click again to remove from the selection pool
+- Left click inside the main window to change what pool (random/guaranteed/cast/blacklist) a spell is in
+
 This is a separate window in which you can create your own Lists - Spell Lists are a dependency of many other mutators, as Spell Lists are to NPCs what Progressions are to Players. The reasoning here is that spells are the foundation of combat, and all other aspects of a character affect the effectiveness of those spells - Progressions allow players to choose and evolve their builds in accordance with their spells, but NPCs don't have that choice, so instead we choose what spells they do have, then relevant mutators act around those choices.
 
 Lists contain the following:
@@ -23,6 +28,10 @@ Lists contain the following:
 Additionally, there is a section for Primary Abilities - this is used specifically in the context of Abilities Mutators - more details can be found in the tooltip.
 
 ![Primary Abilities](./resources/Mutators/SpellLists/Primary%20Abilities.png)
+
+Demo:
+
+https://github.com/user-attachments/assets/5a7bd953-862f-4aa3-8c95-991fcee1ebb8
 
 ## Mutator
 
