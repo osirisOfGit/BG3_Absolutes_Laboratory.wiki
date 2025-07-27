@@ -1,3 +1,10 @@
+## General Rules
+- If a selector option has multiple checkboxes, like Race, and none of those checkboxes are selected, Lab will check if the entity is that parent value or is a child of that parent (for example, setting a Humanoid Race Selector will find all Humanoids and all subraces of Humanoid)
+- Selectors are processed in the order defined - groups are formed at each AND/OR Boundary 
+
+## Walkthrough
+The Dry Run button will preview the results of your selectors based on what was indexed by the Entity Scanner in the Inspector.
+
 Let's start with the below:
 
 ![Myconid Selector - Half](./resources/Selectors/Myconid%20Selector%20-%20Half.png)
