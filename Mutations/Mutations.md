@@ -95,4 +95,6 @@ These are what actually change, or mutate, NPCs. Mutators adhere to the followin
 1. All mutations should be completely reversable without the user having to reload to save before the mutations were applied
 1. All mutation results should be visible and understandable in the Inspector
 
+Some mutators are also designed to be dependent on other mutators - these dependencies are listed in their respectives pages, but users don't have to concern themselves with this much, as each mutator is assigned an internal priority that ensures correct application order. Just know that the UI will render the mutators in this assigned order (if multiple mutators share the same priority, order is not guaranteed between sessions), and this priority is documented in the DEBUG logs: `==== Starting mutator Classes And Subclasses (priority 8) ====`
+
 Given the complex and distinct nature of each Mutation, there isn't much else that can be summarized about them. See [Profiles](https://github.com/osirisOfGit/BG3_Absolutes_Laboratory/wiki/Profiles) for more info about the nuances of loading Mutations
