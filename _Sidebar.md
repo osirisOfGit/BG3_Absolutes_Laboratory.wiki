@@ -7,7 +7,7 @@
 
 [Overview](https://github.com/osirisOfGit/BG3_Absolutes_Laboratory/wiki/Mutations)
 
-[Profiles](https://github.com/osirisOfGit/BG3_Absolutes_Laboratory/wiki/Profiles)
+### [Profiles](https://github.com/osirisOfGit/BG3_Absolutes_Laboratory/wiki/Profiles)
 
 ### [Selectors](https://github.com/osirisOfGit/BG3_Absolutes_Laboratory/wiki/Selectors)
 
