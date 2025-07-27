@@ -57,8 +57,6 @@ AND STAT = 'Myconid_Adult_WhiteSpores`
 
 Choosing `OR` instead would have the expected effect - either the first or second 'clause' must match for the entity to be selected.
 
-If a And/Or is not chosen between two selectors, `AND` is the assumed operation.
-
 Demo:
 
 https://github.com/user-attachments/assets/6ccffbf6-05c6-4c50-b1ea-9927d05a6586
