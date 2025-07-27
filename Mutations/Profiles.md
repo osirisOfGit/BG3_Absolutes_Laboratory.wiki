@@ -8,6 +8,8 @@ Mutations are applied in the order specified - later Mutations override earlier 
 
 Create your profile by dragging and dropping mutations from the left sidebar into the profile section, onto the buttons - you can do it for blank or populated buttons.
 
+https://github.com/user-attachments/assets/0a97047c-1f52-469b-8e8d-ffe16541ae15
+
 ## Exporting Profiles
 
 ### Loose Files
