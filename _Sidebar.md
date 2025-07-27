@@ -9,7 +9,8 @@
 
 [Profiles](https://github.com/osirisOfGit/BG3_Absolutes_Laboratory/wiki/Profiles)
 
-### Selectors
+### [Selectors](https://github.com/osirisOfGit/BG3_Absolutes_Laboratory/wiki/Selectors)
+
 
 ### Mutators
 
