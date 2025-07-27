@@ -7,7 +7,7 @@ This mod is designed for two distinct audiences:
 with a convenient but advanced interface
 1. Laymen users that want to use the results of the above groups work to enhance their own gameplay
 
-Group 1 will be spending their time in the Inspector and Mutations, and will use this Wiki in its entierty - Group 2 will just be activating profiles imported from Group 1's mods and/or files by following [Profiles](https://github.com/osirisOfGit/BG3_Absolutes_Laboratory/wiki/Profiles)
+Group 1 will be spending their time in the Inspector and Mutations, and will use this Wiki in its entierty - Group 2 will just be activating profiles imported from Group 1's mods and/or files by following [Profiles](https://github.com/osirisOfGit/BG3_Absolutes_Laboratory/wiki/User-Profiles-Guide)
 
 ## Disclaimers
 This mod serves as both an interface and coordinator between you and the game - this means there is a lot of functionality that Lab enables you to do, but does not _control_ or 
