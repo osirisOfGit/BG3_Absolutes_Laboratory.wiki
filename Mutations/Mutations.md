@@ -83,7 +83,7 @@ If a And/Or is not chosen between two selectors, `AND` is the assumed operation.
 <details>
 <summary>Demo</summary>
 
-https://github.com/user-attachments/assets/3eb915d6-b19a-4897-94f9-cb6246ef3ec2
+https://github.com/user-attachments/assets/6ccffbf6-05c6-4c50-b1ea-9927d05a6586
 
 </details>
 
