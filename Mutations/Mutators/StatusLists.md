@@ -5,7 +5,7 @@
 
 ## List Designer
 
-![Status List Designer](../../resources/Mutators/StatusLists/StatusList%20Designer.png)
+![Status List Designer](./resources/Mutators/StatusLists/StatusList%20Designer.png)
 
 This interface is built via the same factory as [Spell Lists](https://github.com/osirisOfGit/BG3_Absolutes_Laboratory/wiki/SpellLists), so only the differences are notated here.
 
@@ -18,7 +18,7 @@ This interface is built via the same factory as [Spell Lists](https://github.com
 
 ## Mutator
 
-![Status List Mutator](../../resources/Mutators/StatusLists/StatusList%20Mutator.png)
+![Status List Mutator](./resources/Mutators/StatusLists/StatusList%20Mutator.png)
 
 This is designed very similarily to [Spell Lists](https://github.com/osirisOfGit/BG3_Absolutes_Laboratory/wiki/SpellLists) again, so only the differences are notated:
 - There are no level pools - instead, the mutator checks the combiend levels of the linked Spell Lists that were assigned and uses that to determine what level to use for the given list
@@ -30,6 +30,7 @@ Statuses granted via this mutator are given an indefinite duration - reasoning b
 
 ### Demo
 
+https://github.com/user-attachments/assets/2a18c97b-ff8b-41e9-8083-61d8145055f2
 
 #### Sample Logs
 ```
