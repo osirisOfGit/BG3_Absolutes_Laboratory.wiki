@@ -6,7 +6,9 @@
 6. Reload your save
 7. Done!
 
-If you want your chosen profile to automatically activate when you start a new game, set it as your Default profile by clicking on the Gear icon next to the drop down, hovering over your desired profile, and setting it as Default.
+If you want your chosen profile to automatically activate when you start a new game or load into a game that hasn't had Lab loaded before, set it as your Default profile by clicking on the Gear icon next to the drop down, hovering over your desired profile, and setting it as Default. 
+
+You can set this same dropdown to "Disabled" in a game where you don't want Lab to run and save, so the default won't be used in any save afterwards for that campaign, but will still be the default for others.
 
 Profiles added via mods will be automatically available as long as they're loaded correctly (like any other mod) - you don't have to do anything special.
 
