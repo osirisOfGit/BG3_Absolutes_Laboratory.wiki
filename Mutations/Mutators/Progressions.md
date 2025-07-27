@@ -1,6 +1,6 @@
 # Progressions Mutator
 
-#### Dependency On: [Spell Lists](https://github.com/osirisOfGit/BG3_Absolutes_Laboratory/wiki/SpellLists) || Transient: No || Additive: Yes
+#### Dependency On: [Spell Lists](https://github.com/osirisOfGit/BG3_Absolutes_Laboratory/wiki/SpellLists) || Transient: No || Additive: Yes - Progression groups will be grouped into one pool and randomly chosen from (post filtering)
 
 As mentioned in the [Spell Lists](https://github.com/osirisOfGit/BG3_Absolutes_Laboratory/wiki/SpellLists#spell-list-designer) page, Spell Lists are intended to be for NPCs what Progressions are for Players - as such, I don't really recommend setting real Progressions for NPCs - this mutator is primarily intended to _wipe_ progressions from NPCs by replacing them with useless ones, letting Lab take care of everything a progression would normally handle. Still, you can do what you want, it's your game.
 
