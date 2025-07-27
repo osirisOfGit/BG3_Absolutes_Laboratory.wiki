@@ -6,10 +6,12 @@ This mutator is intended to enable heavily guided randomness in NPC's spell list
 
 ## Spell List Designer
 
-Keybinds:
-- Shift-left click to open the Inspector Popout
-- Ctrl-left click to select multiple spell icons - can only select multiples of the same source (i.e. multiple linked spells, multiple manual spells, multiple spells in the sidebar). Ctrl-left click again to remove from the selection pool
-- Left click inside the main window to change what pool (random/guaranteed/cast/blacklist) a spell is in
+| Keybind | Action |
+|---------|--------|
+| Shift + Left Click | Open the Inspector Popout |
+| Shift while hovering | Display the Inspector Popout |
+| Ctrl + Left Click | Select multiple spell icons (same source only: linked spells, manual spells, or sidebar spells). Ctrl + Left Click again to deselect |
+| Left Click (in middle section) | Change spell pool assignment (random/guaranteed/cast/blacklist) |
 
 This is a separate window in which you can create your own Lists - Spell Lists are a dependency of many other mutators, as Spell Lists are to NPCs what Progressions are to Players. The reasoning here is that spells are the foundation of combat, and all other aspects of a character affect the effectiveness of those spells - Progressions allow players to choose and evolve their builds in accordance with their spells, but NPCs don't have that choice, so instead we choose what spells they do have, then relevant mutators act around those choices.
 
