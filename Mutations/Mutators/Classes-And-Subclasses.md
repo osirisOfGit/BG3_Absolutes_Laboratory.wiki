@@ -10,7 +10,7 @@ As shown above, you can assign multiple (sub)classes to an entity, divying up th
 
 There isn't a direct association to spell lists, as a Death Cleric and a Necromancy Wizard may use the same custom spell list if desired, but you can ensure the group assigned matches the archetype of the entity by ensuring they've been given a certain number of specific spell lists. If multiple Class Groups are eligible to be assigned, one will be randomly chosen.
 
-The Ability Overrides section is separate from the Abilities Mutator - this dictates the Abilities used for the respective checks, ensuring that attack/spell rolls are thematically aligned with the character archetype.
+The Ability Overrides section is separate from the Abilities Mutator - this dictates the Abilities used for the respective checks, ensuring that attack/spell rolls are thematically aligned with the character archetype (can be found under the Stats component on the Entity in the Inspector).
 
 ![Abilities Stats](./resources/Mutators/Classes-And-Subclasses/Abilities%20Stats.png)
 
