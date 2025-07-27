@@ -31,7 +31,7 @@ Additionally, there is a section for Primary Abilities - this is used specifical
 
 Demo:
 
-https://github.com/user-attachments/assets/5a7bd953-862f-4aa3-8c95-991fcee1ebb8
+https://github.com/user-attachments/assets/1ba07028-df59-42bf-aa7a-4f24bab8f680
 
 ## Mutator
 
