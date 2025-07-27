@@ -1,8 +1,28 @@
 # Spell List Mutators
 
+#### Dependencies: Level || Transient: No
+
 This mutator is intended to enable heavily guided randomness in NPC's spell lists that can both mimic existing progression-based lists and include your own customizations
 
 ## Spell List Designer
+
+This is a separate window in which you can create your own Lists - Spell Lists are a dependency of many other mutators, as Spell Lists are to NPCs what Progressions are to Players. The reasoning here is that spells are the foundation of combat, and all other aspects of a character affect the effectiveness of those spells - Progressions allow players to choose and evolve their builds in accordance with their spells, but NPCs don't have that choice, so instead we choose what spells they do have, then relevant mutators act around those choices.
+
+Lists contain the following:
+- Sublists per Entity Level - Row #1 represents Entity Level 1
+	- Manually assigned spells - drag and drop from the browser sidebar (or Copy All in the Progression Browser) on the right to assign to any level. These can be moved to any level once assigned
+	- Progression-linked spells - linking a progression will form an association to that progression, meaning the spells don't actually get added to the List (unless set as Guaranteed); instead, the progression resource will be live queried when necessary, dynamically pulling all spells from it and processing them as though they were manually added.
+		- This means that you can't change what level a spell is assigned to, nor can you remove a spell from a list - you can blacklist them however, preventing them from being used.
+		- This is useful if you expect to add mods in the future that will add spells to a given progression and want to use them automatically, the same way a Player character would
+	- Spells in each sublist are broken up into:
+		- Guaranteed - Will always be assigned to the entity
+		- Randomized - Added to a random pool to be chosen by the Mutator - more below
+		- Cast On Level Load / Cast On Combat Start - as you'd expect, using `Osi.UseSpell`
+		- Blacklist - Only for Progression-linked spells, excludes them from processing
+
+Additionally, there is a section for Primary Abilities - this is used specifically in the context of Abilities Mutators - more details can be found in the tooltip.
+
+![Primary Abilities](./resources/Mutators/SpellLists/Primary%20Abilities.png)
 
 ## Mutator
 
