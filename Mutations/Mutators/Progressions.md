@@ -14,7 +14,11 @@ Progressions can be set to a % of the character's level - these values _do not_ 
 ### Implementation Details
 - Progressions are one of the weirder components in the game - they aren't simple properties on an entity, they're actually entities in of themselves, associated to an entity via the Owner component. To prevent compounding bloat, Lab will destroy any progression entities it removes from an entity, recreating them as necessary. I haven't seen any adverse impacts from doing this.
 
-### Sample Logs
+### Demo
+
+https://github.com/user-attachments/assets/8677818d-6cd8-4689-ba9a-6647819ed5fa
+
+#### Sample Logs
 ```
 [DEBUG] (S) ==== Starting mutator Progressions (priority 10) ====
 [DEBUG] (S) 1 potential progression groups were identified - randomly choosing one
