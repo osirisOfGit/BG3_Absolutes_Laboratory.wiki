@@ -18,9 +18,9 @@ Choosing to export a mutator (not Export For Mod) will create a JSON file under 
 
 Lab will also record any mods used for resources/stats in the packaged mutations in the export itself, validating that these mods are present when the user imports the file. If any are missing, the user is presented with a warning, a detailed report, and the option to continue. If they choose to continue without first loading the mod, Lab will scrub all references to that resource/stat in the relevant selectors/mutators, proactively removing any possible runtime errors - the file itself will be untouched, allowing it to be reimported later (though the original import will need to be deleted via the menu so it isn't renamed on top of the original renaming, causing an `- Imported - Imported` situation).
 
-If any mutations from Mods are used (see below), those mutations will not be exported - instead, a dependency on the mod providing those mutations will be recorded, preserving the link to that mod. If you want to package the mutation separately, copy it to your own folder first, use that in your profile, then export.
-
 ![Profile Dependency Warning](./resources/Profiles/Dependency%20Validation.png)
+
+If any mutations from Mods are used (see below), those mutations will not be exported - instead, a dependency on the mod providing those mutations will be recorded, preserving the link to that mod. If you want to package the mutation separately, copy it to your own folder first, use that in your profile, then export.
 
 ### For Packaging With A Mod
 
