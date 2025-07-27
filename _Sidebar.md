@@ -18,6 +18,7 @@
 - [Health](https://github.com/osirisOfGit/BG3_Absolutes_Laboratory/wiki/Health)
 - [Spell Lists](https://github.com/osirisOfGit/BG3_Absolutes_Laboratory/wiki/SpellLists)
 - [Passive Lists](https://github.com/osirisOfGit/BG3_Absolutes_Laboratory/wiki/PassiveLists)
+- [Status Lists](https://github.com/osirisOfGit/BG3_Absolutes_Laboratory/wiki/StatusLists)
 - [Abilities](https://github.com/osirisOfGit/BG3_Absolutes_Laboratory/wiki/Abilities)
 - [Progressions](https://github.com/osirisOfGit/BG3_Absolutes_Laboratory/wiki/Progressions)
 - [(Sub)Classes](https://github.com/osirisOfGit/BG3_Absolutes_Laboratory/wiki/Classes-And-Subclasses)
