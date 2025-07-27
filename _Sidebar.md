@@ -16,4 +16,4 @@
 
 - [Level](https://github.com/osirisOfGit/BG3_Absolutes_Laboratory/wiki/Level)
 - [Spell Lists](https://github.com/osirisOfGit/BG3_Absolutes_Laboratory/wiki/SpellLists)
-- [Abilities](https://github.com/osirisOfGit/BG3_Absolutes_Laboratory/wiki/SpellLists)
+- [Abilities](https://github.com/osirisOfGit/BG3_Absolutes_Laboratory/wiki/Abilities)
