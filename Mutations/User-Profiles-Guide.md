@@ -1,7 +1,3 @@
-# Profiles
-
-## USERS USING SOMEONE ELSE'S PROFILE
-
 1. Open MCM
 2. Click on the  Absolute's Laboratory button in the left sidebar
 3. Click on the Mutations Tab
