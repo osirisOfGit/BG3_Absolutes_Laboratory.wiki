@@ -114,6 +114,10 @@ So this can be removed by selecting SpellSet2 from
 Which is accomplished by removing them from the Template associated to her entity handle
 </details>
 
+#### Demo
+
+https://github.com/user-attachments/assets/26956039-cb5b-4ab5-9951-968e8d1c61ae
+
 #### Sample Logs
 
 ```
