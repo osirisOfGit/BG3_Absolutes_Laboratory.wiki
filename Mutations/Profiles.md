@@ -1,6 +1,6 @@
 # Profiles
 
-## USERS LEVERAGING A LOADED PROFILE
+## USERS USING SOMEONE ELSE'S PROFILE
 
 1. Open MCM
 2. Click on the  Absolute's Laboratory button in the left sidebar
