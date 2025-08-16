@@ -1,5 +1,7 @@
 # Welcome To The Absolute's Laboratory
 
+![BG3_Final_01](https://github.com/user-attachments/assets/3305275b-c867-4ae1-b913-5b3138a3e918)
+
 ## Foreword
 
 This mod is designed for two distinct audiences:
