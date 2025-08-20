@@ -1,6 +1,6 @@
 # Health Mutator
 
-#### Dependency On: [Level](https://github.com/osirisOfGit/BG3_Absolutes_Laboratory/wiki/Level) || Transient: Yes || Additive: No
+#### Dependency On: [Level](https://github.com/osirisOfGit/BG3_Absolutes_Laboratory/wiki/Level) || Transient: No (Base game is too inconsistent to trust) || Additive: No
 ---
 
 ![Health Mutator Overview](./resources/Mutators/Health/Health.png)
