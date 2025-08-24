@@ -24,3 +24,4 @@
 - [Progressions](https://github.com/osirisOfGit/BG3_Absolutes_Laboratory/wiki/Progressions)
 - [(Sub)Classes](https://github.com/osirisOfGit/BG3_Absolutes_Laboratory/wiki/Classes-And-Subclasses)
 - [Action Resources](https://github.com/osirisOfGit/BG3_Absolutes_Laboratory/wiki/Action-Resources)
+- [Boosts](https://github.com/osirisOfGit/BG3_Absolutes_Laboratory/wiki/Boosts)
